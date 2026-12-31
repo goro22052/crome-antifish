@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Antifish: credential protection"
+  },
+  "extShortName": {
+    "message": "Antifish"
+  },
+  "extDescription": {
+    "message": "Warns about entering a login or password on a domain that is not in the corporate trusted domains list."
+  },
+  "defaultTitle": {
+    "message": "Antifish"
+  },
+  "optTitle": {
+    "message": "Options — Antifish"
+  },
+  "optHeading": {
+    "message": "Antifish"
+  },
+  "optSubtitle": {
+    "message": "Corporate credential protection against phishing"
+  },
+  "optTrustedTitle": {
+    "message": "Trusted (corporate) domains"
+  },
+  "optHint": {
+    "message": "On these domains and all their subdomains, warnings are not shown. If the list is empty, the defaults eridon.ua and eridon.com.ua are trusted. On all other sites, a warning banner appears while you enter login or password data."
+  },
+  "optAddFormLabel": {
+    "message": "Domain"
+  },
+  "optAddButton": {
+    "message": "Add"
+  },
+  "optHelp": {
+    "message": "For example: example.com or login.example.com. Subdomains of an added domain are also trusted."
+  },
+  "optListTitle": {
+    "message": "Added domains"
+  },
+  "optCount": {
+    "message": "In list: $1"
+  },
+  "optRemove": {
+    "message": "Remove"
+  },
+  "optRemoveAria": {
+    "message": "Remove domain $1"
+  },
+  "optEmptyState": {
+    "message": "The list is empty — the defaults eridon.ua and eridon.com.ua are trusted together with their subdomains. After adding your own domain, only your list is used."
+  },
+  "optPrivacy": {
+    "message": "The extension does not read, store, or transmit the values of entered passwords. It only checks the domain of the page where you enter credentials."
+  },
+  "optEmptyInput": {
+    "message": "Enter a domain, for example example.com."
+  },
+  "optInvalidDomain": {
+    "message": "Invalid domain. Enter a domain name like example.com. IPs and single-label names are not supported."
+  },
+  "optDuplicate": {
+    "message": "Domain $1 is already in the list."
+  },
+  "optAddSuccess": {
+    "message": "Domain $1 added. Its subdomains are also considered trusted."
+  },
+  "optRemoveSuccess": {
+    "message": "Domain $1 removed. Warnings on it are re-enabled."
+  },
+  "optLoadError": {
+    "message": "Failed to load the domain list: $1"
+  },
+  "optSaveError": {
+    "message": "Failed to save changes: $1"
+  },
+  "popTitle": {
+    "message": "Antifish"
+  },
+  "popHeading": {
+    "message": "Antifish"
+  },
+  "popSubtitle": {
+    "message": "Checking the current site"
+  },
+  "popEyebrow": {
+    "message": "Current site"
+  },
+  "popOpenOptions": {
+    "message": "Configure trusted domains"
+  },
+  "popAddCurrentDomain": {
+    "message": "Add this domain to trusted domains"
+  },
+  "popDuration5": {
+    "message": "5 min"
+  },
+  "popDuration15": {
+    "message": "15 min"
+  },
+  "popDuration30": {
+    "message": "30 min"
+  },
+  "popDuration60": {
+    "message": "60 min"
+  },
+  "popPauseProtection": {
+    "message": "Pause protection"
+  },
+  "popResume": {
+    "message": "Restore now"
+  },
+  "popPaused": {
+    "message": "Protection paused"
+  },
+  "popCountdown": {
+    "message": "Protection paused. Remaining: $1"
+  },
+  "popAddedCurrent": {
+    "message": "Domain $1 added to trusted domains."
+  },
+  "popStatusTrusted": {
+    "message": "Trusted domain"
+  },
+  "popStatusUntrusted": {
+    "message": "Untrusted domain"
+  },
+  "popStatusNotInspectable": {
+    "message": "Page not inspected"
+  },
+  "popStatusLoading": {
+    "message": "Checking…"
+  },
+  "popDetailTrusted": {
+    "message": "This site is in the corporate trusted list. Credential warnings are not shown."
+  },
+  "popDetailUntrustedShown": {
+    "message": "The warning banner is currently shown on the page."
+  },
+  "popDetailUntrustedHidden": {
+    "message": "A warning about a possible phishing will appear when you start entering login or password data on this site."
+  },
+  "popDetailNotInspectable": {
+    "message": "The extension only inspects ordinary web pages (http/https). Browser service pages and pages of other extensions are not analyzed."
+  },
+  "popPrivacy": {
+    "message": "Passwords are not read or transmitted."
+  },
+  "contentWarning": {
+    "message": "Warning! This domain is not corporate. Be careful when entering credentials — this may be phishing"
+  },
+  "contentDomainLabel": {
+    "message": "Domain:"
+  },
+  "contentGotIt": {
+    "message": "Got it"
+  },
+  "iconTrustedTitle": {
+    "message": "Antifish: domain trusted"
+  },
+  "iconUntrustedTitle": {
+    "message": "Antifish: this domain is not in the trusted list"
+  },
+  "iconNeutralTitle": {
+    "message": "Antifish"
+  },
+  "iconPausedTitle": {
+    "message": "Antifish: protection paused temporarily"
+  }
+}
