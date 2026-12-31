@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Антифішинг: захист облікових даних"
+  },
+  "extShortName": {
+    "message": "Антифішинг"
+  },
+  "extDescription": {
+    "message": "Попереджає про введення логіна чи пароля на домені, який не входить до списку довірених корпоративних доменів."
+  },
+  "defaultTitle": {
+    "message": "Антифішинг"
+  },
+  "optTitle": {
+    "message": "Налаштування — Антифішинг"
+  },
+  "optHeading": {
+    "message": "Антифішинг"
+  },
+  "optSubtitle": {
+    "message": "Захист корпоративних облікових даних від фішингу"
+  },
+  "optTrustedTitle": {
+    "message": "Довірені (корпоративні) домени"
+  },
+  "optHint": {
+    "message": "На цих доменах і всіх їхніх піддоменах попередження не показується. Якщо список порожній, за замовчуванням довіреними вважаються eridon.ua та eridon.com.ua. На всіх інших сайтах під час введення логіна або пароля з’являтиметься банер із попередженням про можливий фішинг."
+  },
+  "optAddFormLabel": {
+    "message": "Домен"
+  },
+  "optAddButton": {
+    "message": "Додати"
+  },
+  "optHelp": {
+    "message": "Наприклад: example.com або login.example.com. Піддомени доданого домену довіряються автоматично."
+  },
+  "optListTitle": {
+    "message": "Додані домени"
+  },
+  "optCount": {
+    "message": "У списку: $1"
+  },
+  "optRemove": {
+    "message": "Видалити"
+  },
+  "optRemoveAria": {
+    "message": "Видалити домен $1"
+  },
+  "optEmptyState": {
+    "message": "Список порожній — за замовчуванням довіреними вважаються eridon.ua та eridon.com.ua разом із піддоменами. Після додавання власного домену використовується лише ваш список."
+  },
+  "optPrivacy": {
+    "message": "Розширення не читає, не зберігає та не передає значення введених паролів. Воно лише перевіряє домен сторінки, на якій ви вводите облікові дані."
+  },
+  "optEmptyInput": {
+    "message": "Введіть домен, наприклад example.com."
+  },
+  "optInvalidDomain": {
+    "message": "Некоректний домен. Вкажіть доменне ім’я на зразок example.com. IP-адреси та однослівні імена не підтримуються."
+  },
+  "optDuplicate": {
+    "message": "Домен $1 уже є у списку."
+  },
+  "optAddSuccess": {
+    "message": "Домен $1 додано. Його піддомени також вважаються довіреними."
+  },
+  "optRemoveSuccess": {
+    "message": "Домен $1 видалено. Попередження на ньому знову ввімкнено."
+  },
+  "optLoadError": {
+    "message": "Не вдалося завантажити список доменів: $1"
+  },
+  "optSaveError": {
+    "message": "Не вдалося зберегти зміни: $1"
+  },
+  "popTitle": {
+    "message": "Антифішинг"
+  },
+  "popHeading": {
+    "message": "Антифішинг"
+  },
+  "popSubtitle": {
+    "message": "Перевірка поточного сайту"
+  },
+  "popEyebrow": {
+    "message": "Поточний сайт"
+  },
+  "popOpenOptions": {
+    "message": "Налаштування довірених доменів"
+  },
+  "popAddCurrentDomain": {
+    "message": "Додати цей домен до довірених"
+  },
+  "popDuration5": {
+    "message": "5 хв"
+  },
+  "popDuration15": {
+    "message": "15 хв"
+  },
+  "popDuration30": {
+    "message": "30 хв"
+  },
+  "popDuration60": {
+    "message": "60 хв"
+  },
+  "popPauseProtection": {
+    "message": "Призупинити захист"
+  },
+  "popResume": {
+    "message": "Відновити зараз"
+  },
+  "popPaused": {
+    "message": "Захист призупинено"
+  },
+  "popCountdown": {
+    "message": "Захист призупинено. Залишилось $1"
+  },
+  "popAddedCurrent": {
+    "message": "Домен $1 додано до довірених."
+  },
+  "popStatusTrusted": {
+    "message": "Довірений домен"
+  },
+  "popStatusUntrusted": {
+    "message": "Недовірений домен"
+  },
+  "popStatusNotInspectable": {
+    "message": "Сторінка не перевіряється"
+  },
+  "popStatusLoading": {
+    "message": "Перевірка…"
+  },
+  "popDetailTrusted": {
+    "message": "Цей сайт входить до списку корпоративних доменів. Попередження під час введення облікових даних не показується."
+  },
+  "popDetailUntrustedShown": {
+    "message": "Банер попередження зараз показано на сторінці."
+  },
+  "popDetailUntrustedHidden": {
+    "message": "Під час введення логіна або пароля на цьому сайті з’явиться попередження про можливий фішинг."
+  },
+  "popDetailNotInspectable": {
+    "message": "Розширення перевіряє лише звичайні веб-сторінки (http/https). Службові сторінки браузера та сторінки інших розширень не аналізуються."
+  },
+  "popPrivacy": {
+    "message": "Паролі не читаються й нікуди не передаються."
+  },
+  "contentWarning": {
+    "message": "Увага! Цей домен не є корпоративним. Будьте обережні під час введення облікових даних — це може бути фішинг"
+  },
+  "contentDomainLabel": {
+    "message": "Домен:"
+  },
+  "contentGotIt": {
+    "message": "Зрозуміло"
+  },
+  "iconTrustedTitle": {
+    "message": "Антифішинг: домен довірений"
+  },
+  "iconUntrustedTitle": {
+    "message": "Антифішинг: цей домен не входить до списку довірених"
+  },
+  "iconNeutralTitle": {
+    "message": "Антифішинг"
+  },
+  "iconPausedTitle": {
+    "message": "Антифішинг: захист тимчасово призупинено"
+  }
+}

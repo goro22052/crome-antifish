@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Антифішинг: захист облікових даних",
-  "short_name": "Антифішинг",
-  "version": "1.0.3",
-  "description": "Попереджає про введення логіна чи пароля на домені, який не входить до списку довірених корпоративних доменів.",
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extShortName__",
+  "version": "1.1.0",
+  "description": "__MSG_extDescription__",
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",
@@ -11,8 +11,9 @@
     "128": "icons/icon128.png"
   },
   "permissions": ["storage"],
+  "default_locale": "uk",
   "action": {
-    "default_title": "Антифішинг",
+    "default_title": "__MSG_defaultTitle__",
     "default_popup": "popup/popup.html",
     "default_icon": {
       "16": "icons/neutral/icon16.png",
@@ -30,7 +31,7 @@
   "content_scripts": [
     {
       "matches": ["http://*/*", "https://*/*"],
-      "js": ["common/domains.js", "content/content.js"],
+      "js": ["common/domains.js", "common/i18n.js", "content/content.js"],
       "run_at": "document_idle",
       "all_frames": true
     }

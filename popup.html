@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>__MSG_popTitle__</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <div class="logo" aria-hidden="true">
+          <svg
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+        </div>
+        <div>
+          <h1>__MSG_popHeading__</h1>
+          <p class="subtitle">__MSG_popSubtitle__</p>
+        </div>
+      </header>
+
+      <section id="status-card" class="status-card" data-state="loading" aria-live="polite">
+        <p class="eyebrow">__MSG_popEyebrow__</p>
+        <p id="hostname" class="hostname">…</p>
+        <p class="status-line">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="status-text" class="status-text">__MSG_popStatusLoading__</span>
+        </p>
+      </section>
+
+      <p id="detail" class="detail" hidden></p>
+
+      <section id="domain-actions" hidden>
+        <button id="add-current-domain" class="btn btn-primary" type="button">
+          __MSG_popAddCurrentDomain__
+        </button>
+        <div id="pause-controls">
+          <select id="pause-duration">
+            <option value="5">__MSG_popDuration5__</option>
+            <option value="15">__MSG_popDuration15__</option>
+            <option value="30">__MSG_popDuration30__</option>
+            <option value="60">__MSG_popDuration60__</option>
+          </select>
+          <button id="pause-now" class="btn" type="button">
+            __MSG_popPauseProtection__
+          </button>
+          <p id="pause-status" class="detail" hidden></p>
+          <button id="resume-now" class="btn btn-primary" type="button" hidden>
+            __MSG_popResume__
+          </button>
+        </div>
+      </section>
+
+      <button id="open-options" class="btn btn-primary" type="button">
+        __MSG_popOpenOptions__
+      </button>
+
+      <p class="privacy-note">__MSG_popPrivacy__</p>
+    </main>
+
+    <script src="../common/domains.js"></script>
+    <script src="../common/i18n.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

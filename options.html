@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>__MSG_optTitle__</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <div class="logo" aria-hidden="true">
+          <svg
+            viewBox="0 0 24 24"
+            width="30"
+            height="30"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+        </div>
+        <div>
+          <h1>__MSG_optHeading__</h1>
+          <p class="subtitle">__MSG_optSubtitle__</p>
+        </div>
+      </header>
+
+      <section class="card" aria-labelledby="trusted-title">
+        <div class="card-head">
+          <h2 id="trusted-title">__MSG_optTrustedTitle__</h2>
+          <p class="hint">
+            __MSG_optHint__
+          </p>
+        </div>
+
+        <form id="add-form" class="add-form" novalidate>
+          <label class="sr-only" for="domain-input">__MSG_optAddFormLabel__</label>
+          <input
+            id="domain-input"
+            name="domain"
+            type="text"
+            placeholder="example.com"
+            autocomplete="off"
+            autocapitalize="none"
+            autocorrect="off"
+            spellcheck="false"
+            inputmode="url"
+            aria-describedby="domain-help form-message"
+          />
+          <button type="submit" class="btn btn-primary">__MSG_optAddButton__</button>
+        </form>
+        <p id="domain-help" class="field-help">
+          __MSG_optHelp__
+        </p>
+        <p id="form-message" class="message" role="alert" aria-live="polite" hidden></p>
+
+        <div class="list-head">
+          <h3>__MSG_optListTitle__</h3>
+          <span id="count-label" class="count" aria-live="polite"></span>
+        </div>
+
+        <ul id="domain-list" class="domain-list" aria-labelledby="trusted-title"></ul>
+        <p id="empty-state" class="empty-state">
+          __MSG_optEmptyState__
+        </p>
+      </section>
+
+      <p class="privacy-note">
+        <svg
+          viewBox="0 0 24 24"
+          width="16"
+          height="16"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <rect x="4" y="11" width="16" height="10" rx="2" />
+          <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+        </svg>
+        <span>
+          __MSG_optPrivacy__
+        </span>
+      </p>
+    </main>
+
+    <script src="../common/domains.js"></script>
+    <script src="../common/i18n.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>
